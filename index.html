@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-lang="id">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
@@ -34,10 +34,6 @@
                 <li><a href="#products" class="nav-link" data-i18n="nav.links.2.text">Produk</a></li>
                 <li><a href="#features" class="nav-link" data-i18n="nav.links.3.text">Layanan</a></li>
                 <li><a href="#contact" class="nav-link" data-i18n="nav.links.4.text">Kontak</a></li>
-                <li class="lang-switcher">
-                    <button class="lang-btn active" data-lang="id" onclick="switchLanguage('id')">ID</button>
-                    <button class="lang-btn" data-lang="en" onclick="switchLanguage('en')">EN</button>
-                </li>
             </ul>
 
             <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
@@ -69,6 +65,7 @@
         <div class="container">
             <div class="about-container">
                 <div class="about-image fade-in">
+                    
                     <img src="images/about-bg.png" alt="D'pur D'jadjan Kitchen">
                 </div>
                 <div class="about-content fade-in">
@@ -127,6 +124,10 @@
             </div>
 
             <!-- Frozen Food - Primary Category -->
+            <div class="section-header fade-in" id="frozenCategoryHeader" style="margin-top: 2rem;">
+                <!-- Frozen category header will be dynamically loaded -->
+            </div>
+            
             <div id="frozenProductsGrid" class="products-grid">
                 <!-- Frozen food products will be dynamically loaded here -->
             </div>
@@ -142,9 +143,8 @@
             </div>
 
             <!-- Bonus Treats - Cakes Section -->
-            <div class="section-header fade-in" style="margin-top: 5rem;">
-                <h2 style="color: var(--accent-teal);">Bonus Treats - Kue & Pastry</h2>
-                <p style="color: var(--text-light);">Pelengkap istimewa untuk acara spesial Anda</p>
+            <div class="section-header fade-in" id="cakeCategoryHeader" style="margin-top: 5rem;">
+                <!-- Cake category header will be dynamically loaded -->
             </div>
 
             <div id="cakeProductsGrid" class="products-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">

@@ -1,3 +1,10 @@
+﻿/***
+ * @Author:xxx
+ * @Date:2026-02-26 13:20:11
+ * @LastModifiedBy:xxx
+ * @Last Modified time:2026-03-03 06:35:13
+ */
+
 // ============================================
 // D'pur D'jadjan - Embedded Content Data
 // No fetch needed - works with file:// protocol
@@ -90,73 +97,134 @@ const CONTENT_DATA = {
         {
           "id": "frozen",
           "name": "Frozen Food Favorit",
+          "subtitle": "Makanan beku premium siap masak untuk kemudahan sehari-hari",
           "items": [
             {
-              "name": "Dimsum Premium Selection",
-              "description": "Aneka dimsum istimewa - siomay, hakao, gyoza dengan isian berlimpah",
-              "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600",
+              "name": "Pastel Sambosa",
+              "description": "Cita rasa istimewa timur tengah dengan isian daging olahan dan rempah pilihan",
+              "image": "./images/pastel-sambosa.jpg",
               "tag": "Bestseller"
             },
             {
-              "name": "Nugget Ayam Homemade",
-              "description": "Nugget ayam asli tanpa pengawet, renyah di luar lembut di dalam",
-              "image": "https://images.unsplash.com/photo-1562059390-a761a084768e?w=600",
+              "name": "Tahu Bakso Spesial",
+              "description": "Olahan tahu pilihan dengan isi daging bermutu, gurih di luar lezat di dalam",
+              "image": "./images/tahu-bakso.jpeg",
               "tag": "Favorit Keluarga"
             },
             {
-              "name": "Risoles & Kroket Mix",
-              "description": "Risoles mayo dan kroket kentang dengan isian daging premium",
-              "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600",
-              "tag": "Ready Stock"
+              "name": "Kue Lumpur",
+              "description": "Kue lumpur lembut dengan isian kentang dan taburan kismis, kelezatan klasik yang tak lekang oleh waktu",
+              "image": "./images/kue-lumpur.jpeg",
+              "tag": "Best Seller"
             },
             {
-              "name": "Bakso Sapi Premium",
-              "description": "Bakso urat, bakso halus, dan bakso aci dengan daging sapi pilihan",
-              "image": "https://images.unsplash.com/photo-1620791144105-a40e78d85572?w=600",
-              "tag": "100% Sapi"
+              "name": "Roti Canai",
+              "description": "Roti canai empuk dengan cita rasa autentik, cocok untuk sarapan atau camilan",
+              "image": "./images/roti-canai.jpeg",
+              "tag": "100% Lezat"
             },
             {
-              "name": "Lumpia Sayur & Udang",
-              "description": "Lumpia segar isi sayuran dan udang, siap goreng",
-              "image": "https://images.unsplash.com/photo-1600198256797-4f212cef5d6b?w=600",
+              "name": "Kebab Daging Sapi",
+              "description": "Kebab daging sapi premium dengan bumbu khas yang menggugah selera, siap untuk digoreng atau dipanggang",
+              "image": "./images/kebab.jpeg",
               "tag": "Varian Baru"
             },
             {
-              "name": "Siap Masak Paket Komplit",
-              "description": "Paket bumbu & bahan masakan siap olah untuk berbagai menu favorit",
-              "image": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=600",
-              "tag": "Pre-Order"
+              "name": "Sambosa Daging Sapi",
+              "description": "Sambosa dengan isian daging sapi pilihan dan rempah khas, cocok untuk camilan atau hidangan pembuka",
+              "image": "./images/sambosa.jpeg",
+              "tag": "Favorit Pelanggan"
             }
           ]
         },
         {
           "id": "cakes",
-          "name": "Bonus Treats - Kue & Pastry",
+          "name": "Kue & Pastry",
           "subtitle": "Pelengkap istimewa untuk acara spesial Anda",
           "items": [
             {
-              "name": "Bolu Jadul Premium",
-              "description": "Bolu lembut klasik dengan cita rasa nostalgia yang autentik",
-              "image": "https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=600",
-              "tag": "Klasik"
+              "name": "Fruit Cake Premium",
+              "description": "Kue buah premium dengan campuran buah kering pilihan dan rempah istimewa, sempurna untuk momen spesial",
+              "image": "./images/kue-bolu.jpeg",
+              "tag": "Fruity & Sweet"
             },
             {
-              "name": "Brownies Fudgy",
-              "description": "Brownies cokelat premium dengan tekstur lembut dan fudgy",
-              "image": "https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=600",
-              "tag": "Rich Chocolate"
+              "name": "Strawberry Cake",
+              "description": "Kue stroberi segar dengan lapisan krim lembut dan buah stroberi pilihan, sempurna untuk momen spesial",
+              "image": "./images/kue-stroberi.jpeg",
+              "tag": "Creamy & Fruity"
             },
             {
-              "name": "Banana Cake Moist",
-              "description": "Cake pisang lembut dengan topping kacang dan keju",
-              "image": "https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=600",
-              "tag": "Moist & Sweet"
+              "name": "Banana Strudel",
+              "description": "Kue strudel pisang dengan lapisan pastry renyah dan isian pisang manis, cocok untuk camilan atau hidangan penutup",
+              "image": "./images/banana-strudel.jpeg",
+              "tag": "Crispy & Sweet"
             },
             {
-              "name": "Lapis Legit Premium",
-              "description": "Kue lapis spesial dengan rempah pilihan dan mentega berkualitas",
-              "image": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600",
-              "tag": "Signature"
+              "name": "Black Forest Cake",
+              "description": "Kue black forest klasik dengan lapisan cokelat lembut, krim segar, dan taburan cokelat parut, sempurna untuk perayaan",
+              "image": "./images/black-forest.jpeg",
+              "tag": "Chocolate Lover"
+            },
+            {
+              "name": "Chiffon Cake",
+              "description": "Kue chiffon lembut dengan tekstur ringan dan rasa yang lezat, cocok untuk berbagai acara",
+              "image": "./images/chiffon-cake.jpeg",
+              "tag": "Light & Fluffy"
+            },
+            {
+              "name": "Rainbow Cake",
+              "description": "Kue pelangi dengan lapisan warna-warni yang ceria dan rasa manis yang menggoda, sempurna untuk ulang tahun dan perayaan",
+              "image": "./images/rainbow-cake.jpeg",
+              "tag": "Colorful & Sweet"
+            }
+          ]
+        },
+          {
+          "id": "culinary",
+          "name": "Masakan Pre-Order",
+          "subtitle": "Masakan siap masak dan katering untuk berbagai kebutuhan",
+          "items": [
+            {
+              "name": "Bento Telur Dadar",
+              "description": "Bento praktis dengan telur dadar gurih, cocok untuk sarapan atau bekal praktis",
+              "image": "./images/nasi-bento.jpeg",
+              "tag": "Sarapan Praktis"
+            },
+            {"name": "Nasi Box Kebuli Ayam",
+              "description": "Nasi box kebuli ayam dengan bumbu khas dan daging ayam empuk, siap untuk dinikmati di acara atau sebagai hidangan harian",
+              "image": "./images/nasi-box-kebuli.jpeg",
+              "tag": "Kebuli Lezat"
+            },
+            {"name": "Tumpeng Ayam",
+              "description": "Tumpeng ayam dengan nasi kuning harum dan lauk pauk lengkap, cocok untuk perayaan dan acara spesial",
+              "image": "./images/tumpeng.jpeg",
+              "tag": "Tumpeng Spesial"
+            },
+            {"name": "Tampahan Nasi Kebuli Kambing",
+              "description": "Tampahan nasi kebuli kambing dengan porsi besar dan cita rasa autentik, ideal untuk acara keluarga atau kumpul bersama teman",
+              "image": "./images/tampahan-kebuli.jpeg",
+              "tag": "Kebuli Kambing Lezat"
+            },
+            {"name": "Tampahan Nasi Biryani",
+              "description": "Tampahan nasi biryani dengan rempah khas dan daging pilihan, siap untuk dinikmati di acara spesial atau sebagai hidangan harian",
+              "image": "./images/tampahan-nasi-biryani.jpeg",
+              "tag": "Biryani Spesial"
+            },
+            {"name": "Hampers Nasi Ayam Goreng",
+              "description": "Hampers nasi ayam goreng dengan porsi besar dan lauk lengkap, cocok untuk acara keluarga atau kumpul bersama teman",
+              "image": "./images/hampers-ayam-goreng.jpeg",
+              "tag": "Ayam Goreng Lezat"
+            },
+            {"name": "Nasi Kuning Ayam Goreng",
+              "description": "Nasi kuning dengan ayam goreng gurih, cocok untuk sarapan atau acara spesial",
+              "image": "./images/nasi-kuning-ayam-goreng.jpeg",
+              "tag": "Seafood Delight"
+            },
+            {"name": "Paket Aqiqah Kambing Bumbu",
+              "description": "Paket aqiqah kambing dengan bumbu khas dan daging kambing empuk, siap untuk dinikmati di acara aqiqah atau sebagai hidangan spesial",
+              "image": "./images/paket-aqiqah-kambing-bumbu.jpeg",
+              "tag": "Aqiqah Spesial"
             }
           ]
         }
@@ -193,18 +261,8 @@ const CONTENT_DATA = {
         {
           "icon": "🚚",
           "title": "Pengiriman Cepat",
-          "description": "Pengiriman dengan cooling box khusus untuk menjaga kualitas frozen food tetap optimal sampai tujuan"
+          "description": "Pengiriman cepat aman dan terpercaya sampai tujuan",
         },
-        {
-          "icon": "🎂",
-          "title": "Kue Spesial",
-          "description": "Bonus treats berupa aneka kue dan pastry untuk melengkapi kebutuhan hidangan penutup Anda"
-        },
-        {
-          "icon": "🤝",
-          "title": "B2B Partnership",
-          "description": "Kemitraan untuk toko, warung, dan bisnis F&B dengan harga dan sistem yang menguntungkan"
-        }
       ]
     },
     "contact": {
@@ -279,283 +337,6 @@ const CONTENT_DATA = {
     },
     "whatsapp": {
       "message": "Halo D'pur D'jadjan! Saya ingin memesan produk frozen food dan kuliner."
-    }
-  },
-  'en': {
-    "meta": {
-      "title": "D'pur D'jadjan - Premium Frozen Food & Culinary Specialist",
-      "description": "Premium quality frozen food, pre-order ready-to-cook meals, and finest culinary products from D'pur D'jadjan"
-    },
-    "nav": {
-      "brand": "D'pur D'jadjan",
-      "links": [
-        { "text": "Home", "href": "#home" },
-        { "text": "About Us", "href": "#about" },
-        { "text": "Products", "href": "#products" },
-        { "text": "Services", "href": "#features" },
-        { "text": "Contact", "href": "#contact" }
-      ]
-    },
-    "hero": {
-      "headline": "Premium Deliciousness in Every Bite",
-      "subheadline": "Specializing in high-quality frozen food & pre-order meals. Enjoy convenience with exceptional taste - from freezer straight to your dining table.",
-      "cta": {
-        "primary": "View Products",
-        "whatsapp": "Order via WhatsApp"
-      }
-    },
-    "about": {
-      "title": "Our Story",
-      "content": "At <strong>D'pur D'jadjan</strong>, we bring culinary revolution with premium frozen food specialties and pre-order meals ready to delight your taste. Every product is made with the finest ingredients, processed hygienically, and packaged perfectly to maintain freshness and quality. From practical frozen food to ready-to-cook dishes, we ensure every product delivers the best culinary experience for Indonesian families.",
-      "features": [
-        {
-          "icon": "✨",
-          "title": "Premium Ingredients",
-          "description": "Only the finest ingredients for maximum quality"
-        },
-        {
-          "icon": "❄️",
-          "title": "Hygienic Process",
-          "description": "Strict & modern food safety standards"
-        },
-        {
-          "icon": "👨‍🍳",
-          "title": "Expert Recipes",
-          "description": "Developed by experienced chefs"
-        },
-        {
-          "icon": "💝",
-          "title": "Made with Love",
-          "description": "Every product crafted with attention to detail"
-        }
-      ]
-    },
-    "products": {
-      "title": "Our Signature Products",
-      "subtitle": "Premium Frozen Food & Culinary",
-      "categoryCards": [
-        {
-          "id": "frozenfood",
-          "icon": "❄️",
-          "title": "Frozen Food",
-          "description": "Premium ready-to-cook frozen meals",
-          "link": "frozenfood.html"
-        },
-        {
-          "id": "culinary",
-          "icon": "🍽️",
-          "title": "Culinary",
-          "description": "Pre-order meals & catering services",
-          "link": "culinary.html"
-        },
-        {
-          "id": "bakery",
-          "icon": "🍞",
-          "title": "Bread & Pastry",
-          "description": "Fresh quality cakes and breads",
-          "link": "bakery.html"
-        },
-        {
-          "id": "creative",
-          "icon": "✨",
-          "title": "Creative",
-          "description": "Unique & innovative culinary creations",
-          "link": "creative.html"
-        }
-      ],
-      "categories": [
-        {
-          "id": "frozen",
-          "name": "Favorite Frozen Foods",
-          "items": [
-            {
-              "name": "Premium Dimsum Selection",
-              "description": "Exquisite dimsum varieties - siomai, hakao, gyoza with generous fillings",
-              "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600",
-              "tag": "Bestseller"
-            },
-            {
-              "name": "Homemade Chicken Nuggets",
-              "description": "Real chicken nuggets without preservatives, crispy outside tender inside",
-              "image": "https://images.unsplash.com/photo-1562059390-a761a084768e?w=600",
-              "tag": "Family Favorite"
-            },
-            {
-              "name": "Risoles & Kroket Mix",
-              "description": "Mayo risoles and potato croquettes with premium meat filling",
-              "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600",
-              "tag": "Ready Stock"
-            },
-            {
-              "name": "Premium Beef Meatballs",
-              "description": "Tendon meatballs, smooth meatballs, and tapioca balls with selected beef",
-              "image": "https://images.unsplash.com/photo-1620791144105-a40e78d85572?w=600",
-              "tag": "100% Beef"
-            },
-            {
-              "name": "Vegetable & Shrimp Spring Rolls",
-              "description": "Fresh spring rolls with vegetables and shrimp, ready to fry",
-              "image": "https://images.unsplash.com/photo-1600198256797-4f212cef5d6b?w=600",
-              "tag": "New Variant"
-            },
-            {
-              "name": "Ready-to-Cook Complete Package",
-              "description": "Spice & ingredient packages ready to cook for various favorite menus",
-              "image": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=600",
-              "tag": "Pre-Order"
-            }
-          ]
-        },
-        {
-          "id": "cakes",
-          "name": "Bonus Treats - Cakes & Pastries",
-          "subtitle": "Special complements for your special occasions",
-          "items": [
-            {
-              "name": "Premium Traditional Sponge Cake",
-              "description": "Classic soft sponge cake with authentic nostalgic taste",
-              "image": "https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=600",
-              "tag": "Classic"
-            },
-            {
-              "name": "Fudgy Brownies",
-              "description": "Premium chocolate brownies with soft and fudgy texture",
-              "image": "https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=600",
-              "tag": "Rich Chocolate"
-            },
-            {
-              "name": "Moist Banana Cake",
-              "description": "Soft banana cake with nuts and cheese topping",
-              "image": "https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=600",
-              "tag": "Moist & Sweet"
-            },
-            {
-              "name": "Premium Layer Cake",
-              "description": "Special layered cake with selected spices and quality butter",
-              "image": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600",
-              "tag": "Signature"
-            }
-          ]
-        }
-      ]
-    },
-    "services": {
-      "title": "Why Choose D'pur D'jadjan",
-      "items": [
-        {
-          "icon": "❄️",
-          "title": "Frozen Food Specialist",
-          "description": "More than 50+ premium frozen food products with modern freezing process that preserves nutrients and taste"
-        },
-        {
-          "icon": "🍱",
-          "title": "Pre-Order Meals",
-          "description": "Order your favorite dishes as needed - fresh, hygienic, and ready to serve for events or daily consumption"
-        },
-        {
-          "icon": "📦",
-          "title": "Bulk Orders",
-          "description": "Special prices for large quantity purchases, perfect for culinary businesses, canteens, and catering"
-        },
-        {
-          "icon": "🎉",
-          "title": "Event Catering Packages",
-          "description": "Complete catering solutions for weddings, birthdays, gatherings, and corporate events"
-        },
-        {
-          "icon": "✨",
-          "title": "Custom Orders",
-          "description": "Request menus and portions according to your taste - we're ready to fulfill your special culinary needs"
-        },
-        {
-          "icon": "🚚",
-          "title": "Fast Delivery",
-          "description": "Delivery with special cooling boxes to maintain frozen food quality until destination"
-        },
-        {
-          "icon": "🎂",
-          "title": "Special Cakes",
-          "description": "Bonus treats featuring various cakes and pastries to complement your dessert needs"
-        },
-        {
-          "icon": "🤝",
-          "title": "B2B Partnership",
-          "description": "Partnerships for stores, shops, and F&B businesses with profitable prices and systems"
-        }
-      ]
-    },
-    "contact": {
-      "title": "Get in Touch",
-      "subtitle": "Ready to serve your orders and answer your questions",
-      "info": [
-        {
-          "icon": "📍",
-          "title": "Location",
-          "content": "Jakarta, Indonesia"
-        },
-        {
-          "icon": "📱",
-          "title": "WhatsApp",
-          "content": "+62 877-6423-0333"
-        },
-        {
-          "icon": "📧",
-          "title": "Email",
-          "content": "order@dpurdjadjan.com"
-        },
-        {
-          "icon": "🕒",
-          "title": "Business Hours",
-          "content": "Monday - Saturday: 08:00 - 20:00 WIB<br>Sunday: 09:00 - 18:00 WIB"
-        }
-      ],
-      "form": {
-        "name": "Full Name",
-        "email": "Email Address",
-        "phone": "WhatsApp Number",
-        "message": "Your Message",
-        "submit": "Send Message",
-        "whatsapp": "Direct WhatsApp Chat"
-      }
-    },
-    "footer": {
-      "about": {
-        "title": "D'pur D'jadjan",
-        "description": "Trusted premium frozen food specialist and pre-order meals. Bringing practical deliciousness with guaranteed quality for Indonesian families."
-      },
-      "quickLinks": {
-        "title": "Quick Links",
-        "links": [
-          { "text": "Home", "href": "#home" },
-          { "text": "About Us", "href": "#about" },
-          { "text": "Products", "href": "#products" },
-          { "text": "Services", "href": "#features" },
-          { "text": "Contact", "href": "#contact" }
-        ]
-      },
-      "services": {
-        "title": "Our Services",
-        "links": [
-          { "text": "Frozen Food", "href": "#products" },
-          { "text": "Pre-Order Meals", "href": "#products" },
-          { "text": "Event Catering", "href": "#features" },
-          { "text": "Custom Orders", "href": "#features" },
-          { "text": "Bulk Purchase", "href": "#features" }
-        ]
-      },
-      "newsletter": {
-        "title": "Newsletter",
-        "description": "Get promo info, new products, and culinary tips straight to your email.",
-        "placeholder": "Your Email",
-        "button": "Subscribe"
-      },
-      "social": {
-        "title": "Follow Us"
-      },
-      "copyright": "© 2026 D'pur D'jadjan. All rights reserved."
-    },
-    "whatsapp": {
-      "message": "Hello D'pur D'jadjan! I would like to order frozen food and culinary products."
     }
   }
 };

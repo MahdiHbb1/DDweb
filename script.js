@@ -1,23 +1,18 @@
 // ============================================
 // D'pur D'jadjan - Frozen Food Specialist
-// Multi-Language Dynamic Content System
+// Indonesian Language Content System
 // CORS-Free: Uses embedded data instead of fetch
 // ============================================
 
 // Global state
-let currentLang = 'id'; // Default to Indonesian
 let contentData = null;
 
 // ============================================
 // Initialize Application
 // ============================================
 document.addEventListener('DOMContentLoaded', function() {
-    // Load saved language preference
-    const savedLang = localStorage.getItem('language') || 'id';
-    currentLang = savedLang;
-    
     // Load content and render (synchronous now)
-    loadContent(currentLang);
+    loadContent();
     initializeUI();
     initializeAnimations();
 });
@@ -25,7 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // ============================================
 // Content Loading (No Fetch - Uses Embedded Data)
 // ============================================
-function loadContent(lang) {
+function loadContent() {
     try {
         // Check if CONTENT_DATA is available (from content-data.js)
         if (typeof CONTENT_DATA === 'undefined') {
@@ -33,44 +28,20 @@ function loadContent(lang) {
             return;
         }
         
-        // Get content from embedded data
-        contentData = CONTENT_DATA[lang] || CONTENT_DATA['id'];
+        // Get content from embedded data (Indonesian only)
+        contentData = CONTENT_DATA['id'];
         
         // Update document
         updateDocumentMeta();
         renderAllContent();
         
-        // Update language buttons
-        document.querySelectorAll('.lang-btn').forEach(btn => {
-            btn.classList.toggle('active', btn.dataset.lang === lang);
-        });
-        
         // Update HTML lang attribute
-        document.documentElement.lang = lang;
-        document.documentElement.dataset.lang = lang;
+        document.documentElement.lang = 'id';
         
     } catch (error) {
         console.error('Error loading content:', error);
-        // Fallback to Indonesian if error
-        if (lang !== 'id') {
-            loadContent('id');
-        }
     }
 }
-
-// ============================================
-// Language Switcher
-// ============================================
-window.switchLanguage = function(lang) {
-    if (lang === currentLang) return;
-    
-    currentLang = lang;
-    localStorage.setItem('language', lang);
-    loadContent(lang);
-    
-    // Re-initialize animations for newly rendered content
-    initializeAnimations();
-};
 
 // ============================================
 // Update Document Meta
@@ -184,6 +155,15 @@ function renderProductsSection() {
     // Render Frozen Food Products (Primary)
     const frozenCategory = contentData.products.categories.find(cat => cat.id === 'frozen');
     if (frozenCategory) {
+        // Render frozen category header if it has name
+        const frozenHeader = document.getElementById('frozenCategoryHeader');
+        if (frozenHeader && frozenCategory.name) {
+            frozenHeader.innerHTML = `
+                <h2>${frozenCategory.name}</h2>
+                ${frozenCategory.subtitle ? `<p style="color: var(--text-light);">${frozenCategory.subtitle}</p>` : ''}
+            `;
+        }
+        
         const frozenGrid = document.getElementById('frozenProductsGrid');
         if (frozenGrid) {
             frozenGrid.innerHTML = frozenCategory.items.map(product => `
@@ -214,6 +194,15 @@ function renderProductsSection() {
     // Render Cake Products (Bonus Treats)
     const cakeCategory = contentData.products.categories.find(cat => cat.id === 'cakes');
     if (cakeCategory) {
+        // Render cake category header if it has name
+        const cakeHeader = document.getElementById('cakeCategoryHeader');
+        if (cakeHeader && cakeCategory.name) {
+            cakeHeader.innerHTML = `
+                <h2 style="color: var(--accent-teal);">${cakeCategory.name}</h2>
+                ${cakeCategory.subtitle ? `<p style="color: var(--text-light);">${cakeCategory.subtitle}</p>` : ''}
+            `;
+        }
+        
         const cakeGrid = document.getElementById('cakeProductsGrid');
         if (cakeGrid) {
             cakeGrid.innerHTML = cakeCategory.items.map(product => `
@@ -472,10 +461,7 @@ function initializeUI() {
             e.preventDefault();
             const email = this.querySelector('input[type="email"]').value;
             
-            alert(currentLang === 'id' 
-                ? `Terima kasih! Email ${email} telah terdaftar.`
-                : `Thank you! Email ${email} has been registered.`
-            );
+            alert(`Terima kasih! Email ${email} telah terdaftar.`);
             this.reset();
         });
     }
