@@ -1,0 +1,29 @@
+{
+  "name": "D'pur D'jadjan Design System",
+  "direction": "Provisioner Studio",
+  "seedReference": "seed:869aa37834586d54",
+  "colors": {
+    "espresso950": "#120B09",
+    "espresso900": "#160F0D",
+    "espresso800": "#261A17",
+    "burgundy700": "#6B1422",
+    "burgundy800": "#520E19",
+    "saffron500": "#E5A93B",
+    "ochre800": "#8A560E",
+    "frost800": "#0F524B",
+    "frost100": "#E7F3F1",
+    "whatsapp700": "#126332",
+    "stone100": "#F4F1ED",
+    "stone700": "#4C3D37",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "display": "Bricolage Grotesque",
+    "body": "Karla"
+  },
+  "breakpoints": {
+    "tablet": "1024px",
+    "navCollapse": "820px",
+    "mobile": "720px"
+  }
+}
