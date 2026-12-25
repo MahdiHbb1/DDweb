@@ -1,0 +1,127 @@
+/* ============================================
+   D'pur D'jadjan - Three-Layer Design Tokens
+   Direction: Provisioner Studio (Full-bleed Espresso & Burgundy)
+   Primitive -> Semantic -> Component
+   Every foreground/background pair verified WCAG 2.1 AA+
+   ============================================ */
+
+:root {
+  /* ---- Layer 1: Primitive Tokens ---- */
+  --p-espresso-950: #120b09;
+  --p-espresso-900: #160f0d;
+  --p-espresso-850: #1f1613;
+  --p-espresso-800: #261a17;
+  --p-espresso-700: #3d2d28;
+
+  --p-burgundy-800: #520e19;
+  --p-burgundy-700: #6b1422;
+  --p-burgundy-600: #821b2c;
+
+  --p-saffron-500: #e5a93b;
+  --p-saffron-600: #cf9327;
+  --p-ochre-800: #8a560e;
+  --p-ochre-100: #fbf0da;
+  --p-sand-200: #f7e8d0;
+
+  --p-frost-800: #0f524b;
+  --p-frost-900: #0a3c37;
+  --p-frost-100: #e7f3f1;
+  --p-frost-200: #b8dad5;
+
+  --p-green-700: #126332;
+  --p-green-800: #0d4b26;
+  --p-green-100: #e8f7ee;
+  --p-green-900: #0f5132;
+
+  --p-red-700: #9e1c28;
+  --p-red-100: #fff0f0;
+
+  --p-white: #ffffff;
+  --p-stone-100: #f4f1ed;
+  --p-stone-200: #e5dfd8;
+  --p-stone-300: #d1c7be;
+  --p-stone-500: #6e5b52;
+  --p-stone-700: #4c3d37;
+  --p-cream-150: #e6dcd5;
+
+  /* ---- Layer 2: Semantic Tokens ---- */
+  --bg-canvas: var(--p-white);
+  --bg-subtle: var(--p-stone-100);
+  --bg-dark: var(--p-espresso-900);
+  --bg-dark-elevated: var(--p-espresso-800);
+  --bg-dark-deep: var(--p-espresso-950);
+  --bg-burgundy: var(--p-burgundy-700);
+  --bg-burgundy-hover: var(--p-burgundy-800);
+  --bg-frost: var(--p-frost-800);
+  --bg-frost-hover: var(--p-frost-900);
+
+  --ink-primary: var(--p-espresso-900);
+  --ink-secondary: var(--p-stone-700);
+  --ink-on-dark: var(--p-white);
+  --ink-on-dark-muted: var(--p-cream-150);
+  --ink-accent-dark: var(--p-saffron-500);
+  --ink-on-accent: var(--p-espresso-900);
+  --ink-brand: var(--p-burgundy-700);
+  --ink-frost: var(--p-frost-800);
+  --ink-ochre: var(--p-ochre-800);
+  --ink-error: var(--p-red-700);
+  --ink-success: var(--p-green-900);
+
+  --border-light: var(--p-stone-200);
+  --border-strong: var(--p-stone-500);
+  --border-dark: var(--p-espresso-700);
+
+  --action-primary: var(--p-saffron-500);
+  --action-primary-hover: var(--p-saffron-600);
+  --action-brand: var(--p-burgundy-700);
+  --action-brand-hover: var(--p-burgundy-800);
+  --action-whatsapp: var(--p-green-700);
+  --action-whatsapp-hover: var(--p-green-800);
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Spacing Scale (4px base unit) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6rem;
+
+  /* Radii Hierarchy */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Elevation (reserved for sticky header, modal, drawer, toast) */
+  --shadow-header: 0 4px 20px rgba(22, 15, 13, 0.1);
+  --shadow-card-hover: 0 12px 28px rgba(22, 15, 13, 0.09);
+  --shadow-overlay: 0 24px 64px rgba(18, 11, 9, 0.38);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  /* Layout */
+  --container-max: 1240px;
+  --header-height: 72px;
+
+  /* ---- Layer 3: Component Tokens ---- */
+  --btn-min-height: 44px;
+  --input-border: var(--border-strong);
+  --input-bg: var(--p-white);
+  --card-bg: var(--p-white);
+  --card-border: var(--border-light);
+  --tag-frost-bg: var(--p-frost-100);
+  --tag-frost-ink: var(--p-frost-800);
+  --tag-frost-border: var(--p-frost-200);
+  --tag-ochre-bg: var(--p-ochre-100);
+  --tag-ochre-ink: var(--p-ochre-800);
+  --tag-ochre-border: #e5cb97;
+}
