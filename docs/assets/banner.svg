@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">D'pur D'jadjan Storefront</title>
+  <desc id="bannerDesc">Frozen Food and Pre-Order Culinary Storefront built with React 19, Vite 6, WCAG AA tokens, and WhatsApp Checkout.</desc>
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="1280" height="360" rx="18" />
+    </clipPath>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5A93B" />
+      <stop offset="100%" stop-color="#F2C86E" />
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#261A17" />
+      <stop offset="100%" stop-color="#160F0D" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Matte Espresso Canvas -->
+    <rect width="1280" height="360" fill="#160F0D" />
+
+    <!-- Subtle Geometric Accent Frame on Right (Brand Card Motif) -->
+    <rect x="888" y="42" width="332" height="222" rx="14" fill="url(#cardGlow)" stroke="#3D2C27" stroke-width="1.5" />
+    <rect x="916" y="70" width="126" height="26" rx="5" fill="#0F524B" />
+    <text x="979" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle">FROZEN FOOD</text>
+
+    <!-- Stylized 3-row Order Ledger Preview Motif -->
+    <rect x="916" y="116" width="276" height="36" rx="6" fill="#1D1412" stroke="#332420" stroke-width="1" />
+    <rect x="928" y="128" width="12" height="12" rx="3" fill="#0F524B" />
+    <rect x="950" y="130" width="138" height="8" rx="4" fill="#E6DCD5" opacity="0.88" />
+    <rect x="1142" y="126" width="38" height="16" rx="4" fill="#E5A93B" />
+
+    <rect x="916" y="162" width="276" height="36" rx="6" fill="#1D1412" stroke="#332420" stroke-width="1" />
+    <rect x="928" y="174" width="12" height="12" rx="3" fill="#0F524B" />
+    <rect x="950" y="176" width="112" height="8" rx="4" fill="#E6DCD5" opacity="0.72" />
+    <rect x="1142" y="172" width="38" height="16" rx="4" fill="#6B1422" />
+
+    <rect x="916" y="208" width="276" height="36" rx="6" fill="#1D1412" stroke="#332420" stroke-width="1" />
+    <rect x="928" y="220" width="12" height="12" rx="3" fill="#E5A93B" />
+    <rect x="950" y="222" width="154" height="8" rx="4" fill="#E6DCD5" opacity="0.58" />
+    <rect x="1142" y="218" width="38" height="16" rx="4" fill="#126332" />
+
+    <!-- Bottom Deep Burgundy Ledger Strip -->
+    <rect x="0" y="302" width="1280" height="58" fill="#6B1422" />
+    <line x1="0" y1="302" x2="1280" y2="302" stroke="#E5A93B" stroke-width="2" />
+
+    <!-- Left Brand Crest (DD Monogram) -->
+    <rect x="64" y="54" width="60" height="60" rx="10" fill="#E5A93B" />
+    <rect x="69" y="59" width="50" height="50" rx="7" fill="none" stroke="#160F0D" stroke-width="2" />
+    <text x="94" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#160F0D" text-anchor="middle" letter-spacing="-1">DD</text>
+
+    <!-- Frost Teal Primary Tag beside Crest -->
+    <rect x="140" y="70" width="184" height="28" rx="5" fill="#0F524B" />
+    <text x="232" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#FFFFFF" text-anchor="middle">STOREFRONT v2.0</text>
+
+    <!-- Main Headline & Subtitle -->
+    <text x="64" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="-1.6">D'pur D'jadjan</text>
+    <text x="64" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="23" font-weight="500" fill="#E6DCD5" letter-spacing="-0.2">Frozen Food &amp; Pre-Order Culinary Storefront</text>
+
+    <!-- Saffron Accent Rule -->
+    <rect x="64" y="248" width="96" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <!-- Bottom Ledger Bar Metadata -->
+    <text x="64" y="337" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#F7E8D0">Provisioner Studio Design System  |  WCAG 2.1 AA Verified  |  Multi-Item WhatsApp Checkout</text>
+
+    <!-- Right Tech Stack Pills inside Ledger Strip -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">
+      <rect x="944" y="317" width="84" height="28" rx="5" fill="#160F0D" />
+      <text x="986" y="335" fill="#E5A93B">React 19</text>
+
+      <rect x="1038" y="317" width="70" height="28" rx="5" fill="#160F0D" />
+      <text x="1073" y="335" fill="#E5A93B">Vite 6</text>
+
+      <rect x="1118" y="317" width="102" height="28" rx="5" fill="#0F524B" />
+      <text x="1169" y="335" fill="#FFFFFF">Zero Backend</text>
+    </g>
+  </g>
+</svg>
