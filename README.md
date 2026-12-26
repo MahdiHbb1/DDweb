@@ -49,18 +49,22 @@
 
 <table>
   <tr>
-    <th width="68%">Menu Showcase &amp; ARIA Category Filters (Desktop 1440px)</th>
+    <th width="68%">Menu Showcase &amp; Occasion Filters (Desktop 1440px)</th>
     <th width="32%">Responsive Layout (Mobile 390px)</th>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <img src="docs/screenshots/desktop-catalog.png" alt="D'pur D'jadjan catalog showcase with Frost Teal active tab, search input, and frozen food product cards" width="100%" />
+      <img src="docs/screenshots/desktop-catalog.png" alt="D'pur D'jadjan catalog showcase with Frost Teal active tab, occasion filters, search input, and studio frozen food cards" width="100%" />
     </td>
     <td align="center" valign="top">
       <img src="docs/screenshots/mobile-view.png" alt="D'pur D'jadjan mobile storefront at 390x844 with labeled menu button and zero horizontal overflow" width="100%" />
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/screenshots/desktop-bundles.png" alt="D'pur D'jadjan curated habit bundles section for weekly freezer stock, events, and hampers" width="100%" />
+</p>
 
 ---
 
@@ -69,11 +73,12 @@
 | Capability | What It Ships |
 | --- | --- |
 | **Frozen-First Merchandising** | Hero stage, 4-step ordering strip, and main catalog prioritize Frozen Food and Pre-Order dishes; Bonus Cakes sit cleanly in a subordinated add-on band. |
-| **Multi-Item WhatsApp Checkout** | Persistent slide-over `OrderDrawer` stored in `localStorage` (`dd_order_list_v2`) with quantity controls, notes, empty state, and URI-encoded `wa.me` summaries. |
-| **Filterable Catalog & Quick View** | Accessible ARIA `role="tablist"` (`ArrowLeft`/`ArrowRight`/`Home`/`End`), live search with empty state reset, and `QuickViewModal` with prep/storage details. |
-| **Provisioner Studio Design System** | Three-layer CSS custom properties (`primitive -> semantic -> component`) with zero CSS framework CDN overhead and 21 verified WCAG AA/AAA contrast pairings. |
+| **Curated Habit Bundles** | Three 1-click presets (`CuratedBundles`) tailored to weekly freezer restocks, arisan/pengajian gatherings, and hampers gifting, built strictly from real catalog items. |
+| **Multi-Item WhatsApp Checkout** | Persistent slide-over `OrderDrawer` stored in `localStorage` (`dd_order_list_v2`) with quantity controls, notes, `Bagikan ke Grup` group-share copy, and URI-encoded `wa.me` summaries. |
+| **Filterable Catalog & Dual-View Modal** | Accessible ARIA `role="tablist"` (`ArrowLeft`/`ArrowRight`/`Home`/`End`), occasion filters (`Stok Freezer Harian`, `Acara & Pengajian`, `Hantaran & Syukuran`), live search, and `QuickViewModal` switching between **Foto Studio** and **Foto Asli Dapur**. |
+| **Provisioner Studio Design System** | Three-layer CSS custom properties (`primitive -> semantic -> component`) with zero CSS framework CDN overhead, verified WCAG AA/AAA contrast pairings, concentric radii, and neutral `1px` image outlines. |
 | **Contact & Validation Flow** | Category dropdown, per-field inline validation errors, confirmation panel with direct WhatsApp launch, and clipboard copy fallback. |
-| **Automated Quality Gate** | Zero-dependency `scripts/verify-repo.mjs` validates `vercel.json`, product image paths, dead `href="#"` links, and copy rules in GitHub Actions CI. |
+| **Automated Quality Gate** | Zero-dependency `scripts/verify-repo.mjs` validates `vercel.json`, all `/images/` asset references across `src/`, dead `href="#"` links, and copy rules in GitHub Actions CI. |
 
 ---
 
@@ -167,6 +172,7 @@ npm run dev
 | --- | --- |
 | [DESIGN.md](./DESIGN.md) | Visual identity, 3-layer tokens, WCAG contrast matrix, and motion rules |
 | [PRODUCT.md](./PRODUCT.md) | Brand hierarchy, audience, and content boundaries |
+| [docs/BRAND-STRATEGY.md](./docs/BRAND-STRATEGY.md) | 5-pillar market strategy (habits, trends, target market, positioning, influence) |
 | [docs/CUSTOMIZATION.md](./docs/CUSTOMIZATION.md) | Step-by-step guide to editing products, photos, contact details, and tokens |
 | [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) | Vercel auto-redeploy setup, legacy static migration tips, and alternative hosts |
 | [docs/decisions/0001-react-vite-whatsapp-architecture.md](./docs/decisions/0001-react-vite-whatsapp-architecture.md) | ADR explaining the React 19 + Vite 6 + WhatsApp architecture |

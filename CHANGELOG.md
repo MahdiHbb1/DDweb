@@ -3,6 +3,26 @@
 All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), grounded in repository history.
 
+## [2.1.0] - 2026-12-26
+
+### Added
+- 11 editorial studio product photographs (`1152x864`, 4:3) under `public/images/studio/` covering all 3 Hero Stage dishes, 5 of 6 Frozen Food items, and all 6 Tampahan & Hampers items.
+- Five-pillar brand and market positioning strategy in `docs/BRAND-STRATEGY.md` covering Analisis Kebiasaan, Tren, Target Market, Posisi Pasar, and Lingkungan Pengaruh.
+- `CuratedBundles` section (`src/components/CuratedBundles.jsx`) with 3 one-click order presets built strictly from existing product IDs.
+- Occasion quick-filter bar (`Stok Freezer Harian`, `Acara & Pengajian`, `Hantaran & Syukuran`) in `MenuShowcase`.
+- Dual-view photo switcher (`Foto Studio` vs `Foto Asli Dapur`) inside `QuickViewModal` for studio appeal with authentic packaging transparency (including the PIRT label on Pastel Sambosa).
+- `Bagikan ke Grup` group-share checklist action inside `OrderDrawer` powered by `formatGroupShareMessage` in `OrderContext`.
+- `share` inline SVG icon in `src/components/Icons.jsx`.
+
+### Changed
+- Humanized Indonesian product descriptions, hero copy, and positioning copy in `src/data/products.js`, `src/components/Hero.jsx`, and `src/components/StorySplit.jsx`.
+- Applied interface micro-polish in `src/styles/global.css`: font smoothing, `text-wrap: balance` and `text-wrap: pretty`, neutral `1px` inset image edge rings, concentric `.tab-bar` radius, and tactile `scale(0.96)` `:active` press feedback.
+- Expanded `scripts/verify-repo.mjs` to verify every `/images/` asset reference across all files in `src/` and `index.html` (32 assets checked).
+- Refreshed showcase screenshots (`desktop-hero.png`, `desktop-catalog.png`, `desktop-bundles.png`, `mobile-view.png`) and updated `README.md`.
+
+### Notes
+- Remaining 9 items (`kue-lumpur`, `nasi-kuning`, `nasi-bento`, and 6 secondary `Bonus Kue` items) continue using authentic existing photography until image generation quota resets (`HTTP 429`).
+
 ## [2.0.0] - 2026-12-26
 
 ### Added
