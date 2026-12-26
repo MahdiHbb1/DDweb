@@ -1,0 +1,42 @@
+name: Feature request
+description: Propose a catalog, UI, ordering flow, accessibility, or documentation improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: Explain what user need or developer friction this addresses.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the change clearly and concisely.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Catalog
+        - UI
+        - WhatsApp Checkout
+        - Accessibility
+        - Docs
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: Aligns with Frozen Food & Pre-Order primary positioning (see PRODUCT.md)
+          required: false
+        - label: Does not add fabricated prices, reviews, or statistics
+          required: false

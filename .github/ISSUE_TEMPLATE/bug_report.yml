@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a visual, layout, accessibility, or checkout defect in the storefront.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Briefly describe what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to observe the issue.
+      placeholder: |
+        1. Open the menu showcase
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: viewport
+    attributes:
+      label: Viewport / Device
+      options:
+        - Desktop (1280px+)
+        - Tablet (768px - 1024px)
+        - Mobile (360px - 430px)
+        - Multiple viewports
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs Actual behavior
+      description: State what should happen and what actually happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Console errors or screenshots
+      description: Attach screenshots or paste console output if available.

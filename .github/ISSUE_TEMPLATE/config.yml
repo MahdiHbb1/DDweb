@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: WhatsApp Ordering & Product Inquiries
+    url: https://wa.me/6287764230333
+    about: For customer orders or product availability questions, message D'pur D'jadjan directly on WhatsApp.
+  - name: Storefront Documentation
+    url: https://github.com/MahdiHbb1/DDweb/blob/main/docs/CUSTOMIZATION.md
+    about: Read how to update catalog items, brand contact details, and design tokens.
