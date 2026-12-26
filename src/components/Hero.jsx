@@ -22,7 +22,7 @@ export function Hero({ onExploreFrozen }) {
             </h1>
             <div className="hero-lead-col">
               <p className="hero-subtitle">
-                Kebab daging sapi, tahu bakso, sambosa berlabel PIRT, hingga tampahan kebuli dan tumpeng untuk acara keluarga. Aneka kue tersedia sebagai pelengkap pesanan.
+                Dari kebab daging sapi, tahu bakso, dan sambosa berlabel PIRT untuk freezer rumah, sampai tampahan biryani dan tumpeng untuk acara keluarga. Aneka kue tersedia terpisah sebagai pelengkap.
               </p>
               <div className="hero-actions">
                 <a
@@ -40,6 +40,9 @@ export function Hero({ onExploreFrozen }) {
                 >
                   <Icon name="whatsapp" size={18} />
                   <span>Pesan via WhatsApp</span>
+                </a>
+                <a href="#paket-pilihan" className="hero-secondary-link">
+                  Lihat Paket Siap Pesan
                 </a>
               </div>
             </div>

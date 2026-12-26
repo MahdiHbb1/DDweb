@@ -105,6 +105,14 @@ const PATHS = {
   ),
   expand: (
     <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+  ),
+  share: (
+    <>
+      <circle cx="18" cy="5" r="3" />
+      <circle cx="6" cy="12" r="3" />
+      <circle cx="18" cy="19" r="3" />
+      <path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" />
+    </>
   )
 };
 

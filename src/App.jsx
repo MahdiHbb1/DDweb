@@ -3,6 +3,7 @@ import { OrderProvider } from "./context/OrderContext.jsx";
 import { Header } from "./components/Header.jsx";
 import { Hero } from "./components/Hero.jsx";
 import { MenuShowcase } from "./components/MenuShowcase.jsx";
+import { CuratedBundles } from "./components/CuratedBundles.jsx";
 import { StorySplit } from "./components/StorySplit.jsx";
 import { ServicesLedger } from "./components/ServicesLedger.jsx";
 import { BonusCakesBand } from "./components/BonusCakesBand.jsx";
@@ -39,6 +40,7 @@ export default function App() {
           activeCategory={activeCategory}
           onCategoryChange={setActiveCategory}
         />
+        <CuratedBundles />
         <StorySplit />
         <ServicesLedger />
         <BonusCakesBand />

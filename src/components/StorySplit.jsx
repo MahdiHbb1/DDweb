@@ -18,15 +18,15 @@ export function StorySplit() {
 
         <div>
           <h2 id="storyHeading" className="section-title">
-            Dapur yang Fokus pada Kesiapan Sajian
+            Dapur Rumahan yang Fokus pada Kesiapan Sajian
           </h2>
           <span className="section-rule" aria-hidden="true" />
           <div className="story-prose">
             <p>
-              D'pur D'jadjan menyiapkan dua lini utama: frozen food yang dapat langsung disimpan di freezer untuk kebutuhan harian, serta masakan pre-order seperti nasi kebuli, nasi biryani, tumpeng, dan paket aqiqah untuk acara keluarga maupun kantor.
+              Berbeda dari produk beku pabrikan massal maupun toko kue konvensional, D'pur D'jadjan memfokuskan dapur pada dua lini utama: frozen food siap simpan untuk kebutuhan harian rumah tangga, serta masakan pre-order seperti nasi kebuli, nasi biryani, tumpeng, dan paket aqiqah untuk acara keluarga maupun kantor.
             </p>
             <p>
-              Produk dikemas rapi agar aman saat disimpan maupun dikirim. Jika Anda membutuhkan hidangan penutup untuk melengkapi bingkisan atau meja acara, pilihan kue dan bolu tersedia di bagian Bonus Kue.
+              Setiap pesanan dikemas rapi agar aman disimpan dan pantas saat dikirimkan sebagai bingkisan. Jika Anda membutuhkan hidangan penutup untuk melengkapi meja acara atau hantaran, pilihan kue dan bolu tersedia terpisah di bagian Bonus Kue.
             </p>
           </div>
 

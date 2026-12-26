@@ -10,22 +10,39 @@ const TABS = [
   { id: "all-primary", label: "Semua Utama", count: getProductsByCategory("all-primary").length }
 ];
 
+const OCCASIONS = [
+  { id: "all", label: "Semua Kebutuhan" },
+  { id: "stok-harian", label: "Stok Freezer Harian" },
+  { id: "acara-keluarga", label: "Acara & Pengajian" },
+  { id: "hantaran", label: "Hantaran & Syukuran" }
+];
+
 export function MenuShowcase({ activeCategory, onCategoryChange }) {
   const [searchQuery, setSearchQuery] = useState("");
+  const [activeOccasion, setActiveOccasion] = useState("all");
   const tabRefs = useRef([]);
 
   const items = useMemo(() => {
     const source = getProductsByCategory(activeCategory);
+    const byOccasion =
+      activeOccasion === "all"
+        ? source
+        : source.filter(
+            (item) =>
+              item.occasion === activeOccasion ||
+              (Array.isArray(item.occasions) && item.occasions.includes(activeOccasion))
+          );
+
     const q = searchQuery.trim().toLowerCase();
-    if (!q) return source;
-    return source.filter(
+    if (!q) return byOccasion;
+    return byOccasion.filter(
       (item) =>
         item.name.toLowerCase().includes(q) ||
         item.description.toLowerCase().includes(q) ||
         item.tag.toLowerCase().includes(q) ||
         item.prepNote.toLowerCase().includes(q)
     );
-  }, [activeCategory, searchQuery]);
+  }, [activeCategory, activeOccasion, searchQuery]);
 
   const handleTabKeyDown = (e, idx) => {
     let next = idx;
@@ -36,10 +53,13 @@ export function MenuShowcase({ activeCategory, onCategoryChange }) {
     else return;
     e.preventDefault();
     onCategoryChange(TABS[next].id);
+    setActiveOccasion("all");
     tabRefs.current[next]?.focus();
   };
 
   const activeLabel = TABS.find((t) => t.id === activeCategory)?.label || "Menu Utama";
+  const activeOccasionLabel =
+    OCCASIONS.find((o) => o.id === activeOccasion)?.label || "Semua Kebutuhan";
 
   return (
     <section className="menu-section" id="menu-utama" aria-labelledby="menuUtamaTitle">
@@ -50,7 +70,7 @@ export function MenuShowcase({ activeCategory, onCategoryChange }) {
               Menu Utama: Frozen Food &amp; Pre-Order
             </h2>
             <p className="section-subtitle">
-              Pilih kategori menu utama atau cari nama hidangan. Klik foto produk untuk melihat detail penyimpanan dan penyajian.
+              Pilih kategori menu, filter sesuai kebutuhan rumah atau acara, lalu klik foto produk untuk membandingkan foto studio dan foto asli dapur.
             </p>
             <span className="section-rule section-rule--frost" aria-hidden="true" />
           </div>
@@ -72,7 +92,10 @@ export function MenuShowcase({ activeCategory, onCategoryChange }) {
                   aria-controls="menuUtamaPanel"
                   tabIndex={selected ? 0 : -1}
                   className="tab-btn"
-                  onClick={() => onCategoryChange(tab.id)}
+                  onClick={() => {
+                    onCategoryChange(tab.id);
+                    setActiveOccasion("all");
+                  }}
                   onKeyDown={(e) => handleTabKeyDown(e, idx)}
                 >
                   <span>{tab.label}</span>
@@ -83,6 +106,26 @@ export function MenuShowcase({ activeCategory, onCategoryChange }) {
               );
             })}
           </div>
+        </div>
+
+        <div className="occasion-bar" role="group" aria-label="Filter sesuai kebutuhan">
+          <span className="occasion-label">Kebutuhan:</span>
+          {OCCASIONS.map((occ) => (
+            <button
+              key={occ.id}
+              type="button"
+              className={`occasion-pill${activeOccasion === occ.id ? " is-active" : ""}`}
+              aria-pressed={activeOccasion === occ.id}
+              onClick={() => {
+                setActiveOccasion(occ.id);
+                if (occ.id !== "all" && activeCategory !== "all-primary") {
+                  onCategoryChange("all-primary");
+                }
+              }}
+            >
+              {occ.label}
+            </button>
+          ))}
         </div>
 
         <div className="catalog-toolbar">
@@ -105,7 +148,9 @@ export function MenuShowcase({ activeCategory, onCategoryChange }) {
           <p className="catalog-count" aria-live="polite">
             {searchQuery.trim()
               ? `Menampilkan ${items.length} hasil untuk "${searchQuery.trim()}"`
-              : `${items.length} produk pada kategori ${activeLabel}`}
+              : activeOccasion !== "all"
+                ? `${items.length} produk untuk ${activeOccasionLabel}`
+                : `${items.length} produk pada kategori ${activeLabel}`}
           </p>
         </div>
 
@@ -122,13 +167,15 @@ export function MenuShowcase({ activeCategory, onCategoryChange }) {
                 </div>
                 <h3>Menu tidak ditemukan</h3>
                 <p>
-                  Tidak ada produk yang cocok dengan kata kunci &ldquo;{searchQuery.trim()}&rdquo; pada kategori ini.
+                  Tidak ada produk yang cocok dengan filter saat ini
+                  {searchQuery.trim() ? ` untuk kata kunci "${searchQuery.trim()}"` : ""}.
                 </p>
                 <button
                   type="button"
                   className="btn btn-outline"
                   onClick={() => {
                     setSearchQuery("");
+                    setActiveOccasion("all");
                     onCategoryChange("all-primary");
                   }}
                 >

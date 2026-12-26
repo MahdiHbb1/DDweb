@@ -12,6 +12,7 @@ export function OrderDrawer() {
     removeItem,
     clearItems,
     formatOrderMessage,
+    formatGroupShareMessage,
     showToast
   } = useOrder();
 
@@ -48,6 +49,16 @@ export function OrderDrawer() {
     }
   };
 
+  const handleCopyGroupShare = async () => {
+    const text = formatGroupShareMessage(notes);
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast("Daftar usulan grup disalin. Siap ditempel ke grup WhatsApp.");
+    } catch {
+      showToast("Silakan salin ringkasan dari tombol Salin Ringkasan.");
+    }
+  };
+
   return (
     <div
       className="overlay-backdrop"
@@ -67,7 +78,7 @@ export function OrderDrawer() {
               Daftar Pesanan
             </h2>
             <p className="drawer-subtitle">
-              Ringkasan item untuk dikirim ke WhatsApp D'pur D'jadjan
+              Ringkasan item untuk dikirim ke WhatsApp D'pur D'jadjan atau dibagikan ke grup
             </p>
           </div>
           <button
@@ -89,7 +100,7 @@ export function OrderDrawer() {
               </div>
               <h3>Daftar pesanan masih kosong</h3>
               <p>
-                Pilih produk Frozen Food atau Masakan Pre-Order terlebih dahulu, lalu tambahkan Bonus Kue jika diperlukan.
+                Pilih produk Frozen Food, Paket Siap Pesan, atau Masakan Pre-Order terlebih dahulu, lalu tambahkan Bonus Kue jika diperlukan.
               </p>
               <a
                 href="#menu-utama"
@@ -194,20 +205,28 @@ export function OrderDrawer() {
                 <Icon name="whatsapp" size={18} />
                 <span>Kirim Pesanan via WhatsApp</span>
               </a>
-              <div className="drawer-secondary-row">
+              <div className="drawer-secondary-grid">
                 <button type="button" className="btn btn-outline btn-sm" onClick={handleCopy}>
                   <Icon name="copy" size={15} />
                   <span>Salin Ringkasan</span>
                 </button>
                 <button
                   type="button"
-                  className="btn btn-danger-ghost btn-sm"
-                  onClick={clearItems}
+                  className="btn btn-outline btn-sm"
+                  onClick={handleCopyGroupShare}
                 >
-                  <Icon name="trash" size={15} />
-                  <span>Kosongkan</span>
+                  <Icon name="share" size={15} />
+                  <span>Bagikan ke Grup</span>
                 </button>
               </div>
+              <button
+                type="button"
+                className="btn btn-danger-ghost btn-sm btn-block"
+                onClick={clearItems}
+              >
+                <Icon name="trash" size={15} />
+                <span>Kosongkan Daftar Pesanan</span>
+              </button>
             </div>
           </div>
         )}

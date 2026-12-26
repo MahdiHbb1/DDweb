@@ -1,11 +1,16 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { buildWhatsAppUrl } from "../data/products.js";
 import { useOrder } from "../context/OrderContext.jsx";
 import { Icon } from "./Icons.jsx";
 
 export function QuickViewModal() {
   const { quickViewProduct, setQuickViewProduct, addItem } = useOrder();
+  const [activeSlide, setActiveSlide] = useState(0);
   const closeRef = useRef(null);
+
+  useEffect(() => {
+    setActiveSlide(0);
+  }, [quickViewProduct?.id]);
 
   useEffect(() => {
     if (!quickViewProduct) return;
@@ -31,6 +36,20 @@ export function QuickViewModal() {
       : quickViewProduct.tone === "ochre"
         ? "tag tag--ochre"
         : "tag tag--muted";
+
+  const gallery =
+    Array.isArray(quickViewProduct.gallery) && quickViewProduct.gallery.length > 0
+      ? quickViewProduct.gallery
+      : [
+          {
+            src: quickViewProduct.image,
+            label: "Foto Produk",
+            alt: quickViewProduct.name,
+            objectPosition: quickViewProduct.objectPosition
+          }
+        ];
+
+  const currentMedia = gallery[activeSlide] || gallery[0];
 
   const waUrl = buildWhatsAppUrl(
     `Halo D'pur D'jadjan, saya ingin memesan ${quickViewProduct.name} (${quickViewProduct.tag}).`
@@ -59,14 +78,37 @@ export function QuickViewModal() {
           <Icon name="close" size={20} />
         </button>
 
-        <div className="modal-media">
-          <img
-            src={quickViewProduct.image}
-            alt={quickViewProduct.name}
-            width={quickViewProduct.width}
-            height={quickViewProduct.height}
-            style={{ objectPosition: quickViewProduct.objectPosition }}
-          />
+        <div className="modal-media-wrap">
+          <div className="modal-media">
+            <img
+              src={currentMedia.src}
+              alt={currentMedia.alt || quickViewProduct.name}
+              width={quickViewProduct.width}
+              height={quickViewProduct.height}
+              style={{
+                objectPosition: currentMedia.objectPosition || quickViewProduct.objectPosition
+              }}
+            />
+          </div>
+          {gallery.length > 1 && (
+            <div
+              className="modal-gallery-switch"
+              role="group"
+              aria-label={`Pilih tampilan foto ${quickViewProduct.name}`}
+            >
+              {gallery.map((slide, idx) => (
+                <button
+                  key={slide.src}
+                  type="button"
+                  className={`gallery-switch-btn${activeSlide === idx ? " is-active" : ""}`}
+                  aria-pressed={activeSlide === idx}
+                  onClick={() => setActiveSlide(idx)}
+                >
+                  {slide.label}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="modal-body">
