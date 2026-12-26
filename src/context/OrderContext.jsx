@@ -72,6 +72,38 @@ export function OrderProvider({ children }) {
     [showToast]
   );
 
+  const addBundle = useCallback(
+    (productIds, bundleTitle) => {
+      const validProducts = productIds
+        .map((id) => PRODUCTS.find((p) => p.id === id))
+        .filter(Boolean);
+      if (validProducts.length === 0) return;
+
+      setItems((prev) => {
+        const next = [...prev];
+        validProducts.forEach((product) => {
+          const idx = next.findIndex((i) => i.id === product.id);
+          if (idx >= 0) {
+            next[idx] = { ...next[idx], qty: next[idx].qty + 1 };
+          } else {
+            next.push({
+              id: product.id,
+              name: product.name,
+              tag: product.tag,
+              tier: product.tier,
+              categoryId: product.categoryId,
+              image: product.image,
+              qty: 1
+            });
+          }
+        });
+        return next;
+      });
+      showToast(`${bundleTitle} ditambahkan ke Daftar Pesanan.`);
+    },
+    [showToast]
+  );
+
   const updateQty = useCallback((productId, delta) => {
     setItems((prev) =>
       prev
@@ -117,7 +149,37 @@ export function OrderProvider({ children }) {
       if (notes.trim()) {
         lines.push(`Jadwal / Catatan: ${notes.trim()}`);
       }
-      lines.push("", "Mohon konfirmasi ketersediaan, total biaya, dan opsi pengirimannya. Terima kasih.");
+      lines.push(
+        "",
+        "Mohon konfirmasi ketersediaan, total biaya, dan opsi pengirimannya. Terima kasih."
+      );
+      return lines.join("\n");
+    },
+    [items]
+  );
+
+  const formatGroupShareMessage = useCallback(
+    (notes = "") => {
+      const lines = [`Usulan Daftar Pesanan ${BRAND.name}:`];
+      const primary = items.filter((i) => i.tier !== "secondary");
+      const secondary = items.filter((i) => i.tier === "secondary");
+
+      if (primary.length > 0) {
+        lines.push("", "Menu Utama:");
+        primary.forEach((item) => {
+          lines.push(`[ ] ${item.name} (${item.qty}x)`);
+        });
+      }
+      if (secondary.length > 0) {
+        lines.push("", "Pelengkap Kue:");
+        secondary.forEach((item) => {
+          lines.push(`[ ] ${item.name} (${item.qty}x)`);
+        });
+      }
+      if (notes.trim()) {
+        lines.push("", `Catatan / jadwal: ${notes.trim()}`);
+      }
+      lines.push("", `Konfirmasi pesanan lewat WhatsApp: ${BRAND.whatsappDisplay}`);
       return lines.join("\n");
     },
     [items]
@@ -138,10 +200,12 @@ export function OrderProvider({ children }) {
         dismissToast: () => setToast(null),
         showToast,
         addItem,
+        addBundle,
         updateQty,
         removeItem,
         clearItems,
-        formatOrderMessage
+        formatOrderMessage,
+        formatGroupShareMessage
       }}
     >
       {children}
