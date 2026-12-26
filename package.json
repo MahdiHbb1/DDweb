@@ -2,11 +2,36 @@
   "name": "dpur-djadjan-web",
   "private": true,
   "version": "2.0.0",
+  "description": "Production React 19 + Vite 6 e-commerce storefront for D'pur D'jadjan (frozen food, pre-order culinary catering, and multi-item WhatsApp checkout).",
+  "license": "MIT",
+  "homepage": "https://github.com/MahdiHbb1/DDweb#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MahdiHbb1/DDweb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MahdiHbb1/DDweb/issues"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "ecommerce",
+    "storefront",
+    "whatsapp-ordering",
+    "design-system",
+    "wcag-aa",
+    "frozen-food",
+    "vercel"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "node scripts/verify-repo.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",
