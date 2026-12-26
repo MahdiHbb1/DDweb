@@ -28,32 +28,7 @@ if (!fs.existsSync(vercelPath)) {
   }
 }
 
-// 2. Verify all product image paths exist in public/images/
-const productsPath = path.join(rootDir, "src", "data", "products.js");
-let checkedImages = 0;
-if (!fs.existsSync(productsPath)) {
-  errors.push("Missing src/data/products.js");
-} else {
-  const productsSource = fs.readFileSync(productsPath, "utf8");
-  const imageRegex = /image:\s*["'](\/images\/[^"']+)["']/g;
-  const seen = new Set();
-  let match;
-  while ((match = imageRegex.exec(productsSource)) !== null) {
-    const imgPath = match[1];
-    if (seen.has(imgPath)) continue;
-    seen.add(imgPath);
-    checkedImages += 1;
-    const diskPath = path.join(rootDir, "public", imgPath.replace(/^\//, ""));
-    if (!fs.existsSync(diskPath)) {
-      errors.push(`Missing image asset referenced by src/data/products.js: ${imgPath}`);
-    }
-  }
-  if (checkedImages === 0) {
-    errors.push("No image paths found in src/data/products.js");
-  }
-}
-
-// 3. Scan src/ and index.html for dead href="#" links and em dashes (\u2014)
+// 2. Scan src/ and index.html for image assets, dead href="#" links, and em dashes (\u2014)
 function collectFiles(dir) {
   const results = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -72,6 +47,8 @@ const sourceFiles = [
   path.join(rootDir, "index.html")
 ];
 
+const imagePathRegex = /["'](\/images\/[^"']+)["']/g;
+const checkedImages = new Set();
 const deadLinkRegex = /href\s*=\s*["']#["']/g;
 const emDashChar = "\u2014";
 
@@ -83,6 +60,19 @@ for (const filePath of sourceFiles) {
   const content = fs.readFileSync(filePath, "utf8");
   const rel = path.relative(rootDir, filePath).replace(/\\/g, "/");
 
+  let imgMatch;
+  while ((imgMatch = imagePathRegex.exec(content)) !== null) {
+    const imgPath = imgMatch[1];
+    if (!checkedImages.has(imgPath)) {
+      checkedImages.add(imgPath);
+      const diskPath = path.join(rootDir, "public", imgPath.replace(/^\//, ""));
+      if (!fs.existsSync(diskPath)) {
+        errors.push(`Missing image asset referenced by ${rel}: ${imgPath}`);
+      }
+    }
+  }
+  imagePathRegex.lastIndex = 0;
+
   if (deadLinkRegex.test(content)) {
     errors.push(`Dead placeholder link href="#" found in ${rel}`);
   }
@@ -91,6 +81,10 @@ for (const filePath of sourceFiles) {
   if (content.includes(emDashChar)) {
     errors.push(`Em dash character (U+2014) found in ${rel}`);
   }
+}
+
+if (checkedImages.size === 0) {
+  errors.push("No /images/ asset references found in src/");
 }
 
 if (errors.length > 0) {
@@ -102,5 +96,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `PASS: vercel.json valid, ${checkedImages} product image(s) verified, ${sourceFiles.length} source file(s) clean (0 dead links, 0 em dashes).`
+  `PASS: vercel.json valid, ${checkedImages.size} image asset(s) verified, ${sourceFiles.length} source file(s) clean (0 dead links, 0 em dashes).`
 );
