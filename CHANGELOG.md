@@ -3,6 +3,19 @@
 All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), grounded in repository history.
 
+## [2.2.0] - 2026-12-29
+
+### Added
+- Remaining 10 editorial studio photographs under `public/images/studio/`, completing **21/21 studio assets** (all 20 catalog products at `1152x864` 4:3 plus the `kitchen-spread-studio.jpg` story scene at `864x1152` 3:4):
+  - Frozen Food & Pre-Order: `kue-lumpur-studio.jpg`, `nasi-kuning-studio.jpg`, `nasi-bento-studio.jpg`.
+  - Bonus Kue & Pastry: `banana-strudel-studio.jpg`, `chiffon-cake-studio.jpg`, `fruit-cake-studio.jpg`, `black-forest-studio.jpg`, `strawberry-cake-studio.jpg`, `rainbow-cake-studio.jpg`.
+  - Brand Story editorial scene: `kitchen-spread-studio.jpg`.
+
+### Changed
+- Wired dual-view `gallery` switchers (`Foto Studio` and `Foto Asli Dapur`) for all 20/20 products in `src/data/products.js` with exact measured dimensions.
+- Updated `src/components/StorySplit.jsx` to display `kitchen-spread-studio.jpg` (`864x1152`).
+- Refreshed showcase screenshots (`desktop-hero.png`, `desktop-catalog.png`, `desktop-bundles.png`, `mobile-view.png`).
+
 ## [2.1.0] - 2026-12-26
 
 ### Added
