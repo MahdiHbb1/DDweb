@@ -8,10 +8,10 @@ export function StorySplit() {
       <div className="container story-grid">
         <div className="story-media">
           <img
-            src="/images/about-bg.png"
-            alt="Ilustrasi suasana dapur D'pur D'jadjan saat menyiapkan bahan dan bumbu"
-            width={768}
-            height={998}
+            src="/images/studio/kitchen-spread-studio.jpg"
+            alt="Suasana meja dapur studio D'pur D'jadjan dengan rempah utuh, wadah keramik, sambosa, dan tahu bakso hangat"
+            width={864}
+            height={1152}
             loading="lazy"
           />
         </div>

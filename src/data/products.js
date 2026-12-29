@@ -244,10 +244,24 @@ export const PRODUCTS = [
       "Kue lumpur lembut berbahan kentang dengan taburan kismis untuk sajian santai keluarga di rumah.",
     detailNote:
       "Tanyakan ketersediaan batch terbaru melalui WhatsApp sebelum menjadwalkan pengiriman.",
-    image: "/images/kue-lumpur.jpeg",
-    width: 1038,
-    height: 2048,
-    objectPosition: "center 52%"
+    image: "/images/studio/kue-lumpur-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/kue-lumpur-studio.jpg",
+        label: "Foto Studio",
+        alt: "Kue Lumpur D'pur D'jadjan versi foto studio di atas piring keramik krem",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/kue-lumpur.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Kue Lumpur D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center 52%"
+      }
+    ]
   },
 
   // ---- PRIMARY: MASAKAN PRE-ORDER (8 items) ----
@@ -470,10 +484,24 @@ export const PRODUCTS = [
       "Nasi kuning gurih dengan ayam goreng berbumbu klasik untuk sarapan bersama atau konsumsi acara keluarga.",
     detailNote:
       "Dimasak segar sesuai jadwal pesanan masuk.",
-    image: "/images/nasi-kuning-ayam-goreng.jpeg",
-    width: 1143,
-    height: 1453,
-    objectPosition: "center 45%"
+    image: "/images/studio/nasi-kuning-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/nasi-kuning-studio.jpg",
+        label: "Foto Studio",
+        alt: "Nasi Kuning Ayam Goreng D'pur D'jadjan versi foto studio di atas piring batu krem",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/nasi-kuning-ayam-goreng.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Nasi Kuning Ayam Goreng D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center 45%"
+      }
+    ]
   },
   {
     id: "culinary-bento-telur",
@@ -489,10 +517,24 @@ export const PRODUCTS = [
       "Nasi bento ringkas dengan lauk telur dadar untuk bekal sekolah, kantor, atau acara anak.",
     detailNote:
       "Mendukung pemesanan per kotak maupun jumlah banyak untuk kegiatan grup.",
-    image: "/images/nasi-bento.jpeg",
-    width: 896,
-    height: 697,
-    objectPosition: "center center"
+    image: "/images/studio/nasi-bento-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/nasi-bento-studio.jpg",
+        label: "Foto Studio",
+        alt: "Bento Telur Dadar D'pur D'jadjan versi foto studio dalam kotak kraft rapi",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/nasi-bento.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Bento Telur Dadar D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center center"
+      }
+    ]
   },
 
   // ---- SECONDARY: BONUS KUE & PASTRY (6 items) ----
@@ -509,10 +551,24 @@ export const PRODUCTS = [
       "Pastry berlapis renyah dengan isian pisang manis dan keju panggang untuk teman teh atau tambahan hantaran.",
     detailNote:
       "Dapat digabung bersama pesanan frozen food atau masakan pre-order dalam satu pengiriman.",
-    image: "/images/banana-strudel.jpeg",
-    width: 720,
-    height: 1066,
-    objectPosition: "center 50%"
+    image: "/images/studio/banana-strudel-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/banana-strudel-studio.jpg",
+        label: "Foto Studio",
+        alt: "Banana Strudel D'pur D'jadjan versi foto studio di atas papan travertine",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/banana-strudel.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Banana Strudel D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center 50%"
+      }
+    ]
   },
   {
     id: "cake-chiffon",
@@ -527,10 +583,24 @@ export const PRODUCTS = [
       "Bolu chiffon ringan dan lembut sebagai hidangan penutup keluarga setelah makan bersama.",
     detailNote:
       "Tanyakan varian rasa yang tersedia lewat WhatsApp saat mengonfirmasi pesanan utama.",
-    image: "/images/chiffon-cake.jpeg",
-    width: 960,
-    height: 1280,
-    objectPosition: "center center"
+    image: "/images/studio/chiffon-cake-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/chiffon-cake-studio.jpg",
+        label: "Foto Studio",
+        alt: "Chiffon Cake D'pur D'jadjan versi foto studio di atas cake stand keramik putih",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/chiffon-cake.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Chiffon Cake D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center center"
+      }
+    ]
   },
   {
     id: "cake-fruit",
@@ -545,10 +615,24 @@ export const PRODUCTS = [
       "Bolu buah panggang dengan campuran buah kering dan irisan almond untuk tambahan bingkisan.",
     detailNote:
       "Dipanggang sesuai pesanan untuk melengkapi paket hantaran atau meja tamu.",
-    image: "/images/kue-bolu.jpeg",
-    width: 1600,
-    height: 1187,
-    objectPosition: "center center"
+    image: "/images/studio/fruit-cake-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/fruit-cake-studio.jpg",
+        label: "Foto Studio",
+        alt: "Fruit Cake Premium D'pur D'jadjan versi foto studio bertabur almond dan buah kering",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/kue-bolu.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Fruit Cake Premium D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center center"
+      }
+    ]
   },
   {
     id: "cake-black-forest",
@@ -563,10 +647,24 @@ export const PRODUCTS = [
       "Kue cokelat berlapis krim dengan serutan cokelat gelap dan ceri sebagai pelengkap perayaan ulang tahun.",
     detailNote:
       "Bisa dipesan bersamaan dengan tumpeng atau nasi box acara.",
-    image: "/images/black-forest.jpeg",
-    width: 960,
-    height: 1280,
-    objectPosition: "center 45%"
+    image: "/images/studio/black-forest-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/black-forest-studio.jpg",
+        label: "Foto Studio",
+        alt: "Black Forest Cake D'pur D'jadjan versi foto studio di atas piring batu gelap",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/black-forest.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Black Forest Cake D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center 45%"
+      }
+    ]
   },
   {
     id: "cake-strawberry",
@@ -581,10 +679,24 @@ export const PRODUCTS = [
       "Kue berlapis krim ringan dengan topping stroberi sebagai penutup manis acara keluarga.",
     detailNote:
       "Tambahkan ke Daftar Pesanan jika membutuhkan sajian penutup pelengkap.",
-    image: "/images/kue-stroberi.jpeg",
-    width: 720,
-    height: 756,
-    objectPosition: "center center"
+    image: "/images/studio/strawberry-cake-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/strawberry-cake-studio.jpg",
+        label: "Foto Studio",
+        alt: "Strawberry Cake D'pur D'jadjan versi foto studio di atas piring porselen putih",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/kue-stroberi.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Strawberry Cake D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center center"
+      }
+    ]
   },
   {
     id: "cake-rainbow",
@@ -599,10 +711,24 @@ export const PRODUCTS = [
       "Bolu lapis warna-warni lembut untuk pelengkap ulang tahun anak atau kumpul keluarga.",
     detailNote:
       "Hubungi kami melalui WhatsApp untuk konfirmasi ukuran loyang dan jadwal pengiriman.",
-    image: "/images/rainbow-cake.jpeg",
-    width: 777,
-    height: 809,
-    objectPosition: "center center"
+    image: "/images/studio/rainbow-cake-studio.jpg",
+    width: 1152,
+    height: 864,
+    objectPosition: "center center",
+    gallery: [
+      {
+        src: "/images/studio/rainbow-cake-studio.jpg",
+        label: "Foto Studio",
+        alt: "Rainbow Cake D'pur D'jadjan versi foto studio dengan potongan enam lapis warna",
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/rainbow-cake.jpeg",
+        label: "Foto Asli Dapur",
+        alt: "Rainbow Cake D'pur D'jadjan versi foto asli dapur",
+        objectPosition: "center center"
+      }
+    ]
   }
 ];
 
